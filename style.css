@@ -75,3 +75,15 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .dive-slider-labels{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr);align-items:center;text-align:center;font-size:12px;pointer-events:none;color:#eaf2f4;mix-blend-mode:difference}
 @media(max-width:650px){.dive-view{--dial-radius:106px;padding:13svh 4vw 4svh calc(var(--dial-radius) + 17px);column-gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}.dive-dial-face button{font-size:8px;padding:2px}.dive-story p{font-size:12px}.dive-story h2{font-size:13px}.dive-cover{font-size:11px}.dive-slider-labels{font-size:10px}}
 @media(prefers-reduced-motion:reduce){#world,.dive-view,.dive-dial-face button,.dive-slider-handle{transition-duration:120ms}}
+
+/* Each sea continues into a single, unbroken underwater canvas. */
+.dive-view{isolation:isolate;background:transparent}
+.dive-underwater{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#102d4c}
+.dive-underwater canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 650ms ease}
+.dive-underwater canvas.is-current{opacity:1}
+.dive-underwater::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#061b301c,transparent 22%,#061b3026 36%,transparent 63%);pointer-events:none}
+.dive-story{text-shadow:0 1px 12px #061b3055}
+.dive-cover{background:#bdd9d013;border-color:#c2e0db42;backdrop-filter:blur(5px)}
+.dive-dial-face{background:#112e4233;backdrop-filter:blur(4px)}
+.dive-slider{background:#0b293c55}
+@media(prefers-reduced-motion:reduce){.dive-underwater canvas{transition:none}}
