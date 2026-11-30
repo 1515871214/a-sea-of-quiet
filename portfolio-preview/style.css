@@ -50,7 +50,7 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .work-light{position:absolute;left:0;top:0;width:58px;height:58px;margin:-29px 0 0 -29px;pointer-events:auto;border-radius:50%}
 .work-light:hover,.work-light:focus-visible{box-shadow:0 0 20px #fff8d882;outline:1px solid #fff4d5a8}
 .work-light[hidden]{display:none}
-.dive-view{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);grid-template-rows:minmax(0,1fr) auto;align-content:center;column-gap:clamp(22px,5vw,80px);padding:12svh 6vw 5svh max(13vw,120px);color:#eff7f4;background:linear-gradient(180deg,#0f2f3d36,#102938ba 42%,#102938 100%);opacity:0;transform:translateY(18svh);visibility:hidden;transition:transform 900ms cubic-bezier(.44,.04,.25,1),opacity 650ms,visibility 900ms}
+.dive-view{--dial-radius:clamp(152px,18vw,284px);position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);grid-template-rows:minmax(0,1fr) auto;align-content:center;column-gap:clamp(22px,5vw,80px);padding:12svh 6vw 5svh calc(var(--dial-radius) + 32px);color:#eff7f4;background:linear-gradient(180deg,#0f2f3d36,#102938ba 42%,#102938 100%);opacity:0;transform:translateY(18svh);visibility:hidden;transition:transform 900ms cubic-bezier(.44,.04,.25,1),opacity 650ms,visibility 900ms}
 .is-dived .dive-view{opacity:1;transform:translateY(0);visibility:visible;pointer-events:auto}
 .dive-surface{position:absolute;top:max(20px,env(safe-area-inset-top));right:clamp(18px,4vw,68px);border:1px solid #ffffff6b;border-radius:22px;color:inherit;padding:7px 13px;background:#102938ad;font-size:16px}
 .dive-surface span{font-size:11px;margin-left:3px}
@@ -62,17 +62,17 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .dive-story p{line-height:1.8;margin-bottom:13px}
 .dive-cover{width:100%;min-height:min(36svh,280px);display:grid;place-items:center;background:linear-gradient(135deg,#51829047,#9dbac02b);border:1px solid #b1d1d648;color:#c0d6dc;font-size:13px;border-radius:5px;overflow:hidden}
 .dive-cover img{width:100%;height:auto;display:block}
-.dive-dial{position:absolute;left:0;top:50%;transform:translateY(-50%);width:clamp(76px,9vw,142px)}
+.dive-dial{position:absolute;left:0;top:50%;transform:translateY(-50%);width:var(--dial-radius)}
 .dive-dial::before{content:"";position:absolute;inset:-10px -12px -10px 0;border:1px solid #a2c6d15e;border-left:0;border-radius:0 100% 100% 0 / 0 50% 50% 0;pointer-events:none}
 .dive-dial-face{width:100%;aspect-ratio:1/2;position:relative;border:1px solid #91b6c385;border-left:0;border-radius:0 100% 100% 0 / 0 50% 50% 0;background:#152e3a7d;touch-action:none;cursor:grab}
 .dive-dial-face:active{cursor:grabbing}
 .dive-dial-face::before{content:"";position:absolute;left:0;width:72%;height:1px;top:50%;background:linear-gradient(90deg,#f5dbab26,#f5dbab);pointer-events:none}
 .dive-dial-face::after{content:"";position:absolute;left:70%;top:50%;width:5px;height:5px;transform:translateY(-50%) rotate(45deg);border-top:1px solid #f5dbab;border-right:1px solid #f5dbab;pointer-events:none}
-.dive-dial-face button{position:absolute;transform:translate(-50%,-50%);font:11px system-ui;color:#a4bfc7;padding:4px 5px;border-radius:4px;background:#132c37;opacity:.48;transition:left 300ms cubic-bezier(.2,.75,.3,1),top 300ms cubic-bezier(.2,.75,.3,1),opacity 220ms,background-color 220ms,color 220ms}
-.dive-dial-face button[aria-pressed=true]{background:#f5dbab;color:#173441;opacity:1;z-index:1}
+.dive-dial-face button{position:absolute;transform:translate(-50%,-50%);font:11px system-ui;color:#a4bfc7;padding:4px 5px;background:none;white-space:nowrap;opacity:.48;transition:transform 240ms,left 300ms cubic-bezier(.2,.75,.3,1),top 300ms cubic-bezier(.2,.75,.3,1),opacity 220ms,color 220ms}
+.dive-dial-face button[aria-pressed=true]{color:#fffaf0;opacity:1;z-index:1;transform:translate(-50%,-50%) scale(1.55);text-shadow:0 0 10px #fff3cf77}
 .dive-dial-face button.dial-wrap{transition:none}
 .dive-slider{grid-column:1/-1;justify-self:center;position:relative;width:min(740px,100%);height:52px;margin-top:18px;border:1px solid #a2bbc489;border-radius:6px;background:#163b4d59;touch-action:none;cursor:ew-resize;backdrop-filter:blur(9px)}
 .dive-slider-handle{position:absolute;left:0;top:3px;bottom:3px;width:20%;background:#e5d4ad91;border:1px solid #f4e5bb7a;border-radius:4px;transform:translateX(calc(var(--stop,0) * 100%));transition:transform 180ms ease}
 .dive-slider-labels{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr);align-items:center;text-align:center;font-size:12px;pointer-events:none;color:#eaf2f4;mix-blend-mode:difference}
-@media(max-width:650px){.dive-view{padding:13svh 4vw 4svh 66px;column-gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}.dive-dial{width:53px}.dive-dial-face button{font-size:8px;padding:2px}.dive-story p{font-size:12px}.dive-story h2{font-size:13px}.dive-cover{font-size:11px}.dive-slider-labels{font-size:10px}}
+@media(max-width:650px){.dive-view{--dial-radius:106px;padding:13svh 4vw 4svh calc(var(--dial-radius) + 17px);column-gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}.dive-dial-face button{font-size:8px;padding:2px}.dive-story p{font-size:12px}.dive-story h2{font-size:13px}.dive-cover{font-size:11px}.dive-slider-labels{font-size:10px}}
 @media(prefers-reduced-motion:reduce){#world,.dive-view,.dive-dial-face button,.dive-slider-handle{transition-duration:120ms}}
