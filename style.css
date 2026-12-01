@@ -205,8 +205,9 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .dive-slider-handle{top:2px;bottom:2px;left:10%;width:12%;max-width:96px;border:0;border-radius:0;transform:translateX(-50%);transition:none;background:radial-gradient(ellipse at center,#f6dea485 0%,#e6c57e57 18%,#d5b56c29 38%,#d5b56c0e 58%,transparent 76%);filter:blur(.7px);pointer-events:none}
 .dive-slider-handle::after{content:none}
 .slider-stops{position:absolute;inset:0;pointer-events:none}
-.slider-stop{position:absolute;left:0;top:50%;width:6px;height:6px;transform:translate(-50%,-50%);border:1px solid #cdb37b;background:transparent;border-radius:50%;opacity:.65;transition:opacity 200ms}
-.slider-stop.is-current{opacity:0}
+.slider-stop{position:absolute;left:0;top:50%;width:8px;height:10px;transform:translate(-50%,-50%);border:0;background:#ac9462;border-radius:0;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);opacity:.36;filter:blur(.12px);transition:opacity 260ms,filter 400ms,transform 400ms,background-color 400ms}
+.slider-stop.is-current{opacity:.36}
+.slider-stop.is-current.is-lit{opacity:.72;background:#e6cd94;filter:blur(.55px);transform:translate(-50%,-50%) scale(1.35)}
 .slider-light-field{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none}
 .slider-light-mote{position:absolute;left:0;top:calc(50% - 1.5px);width:3px;height:3px;background:radial-gradient(circle,#f3d99faa,transparent 76%);border-radius:50%;filter:blur(.2px);pointer-events:none}
 .slider-attractor{position:absolute;top:50%;width:24px;height:12px;background:radial-gradient(ellipse at center,#f1d99d66,#d5b56c22 42%,transparent 76%);filter:blur(.6px);pointer-events:none}
