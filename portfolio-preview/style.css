@@ -158,3 +158,21 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 @keyframes dial-light-gather{0%{opacity:0;transform:translate(calc(var(--tx) + var(--dx)),var(--dy)) scale(.5)}25%{opacity:.65}70%{opacity:.5}100%{opacity:0;transform:translate(var(--tx),0) scale(.25)}}
 @media(max-width:650px){.dive-dial-toggle{width:30px}.dive-dial-toggle svg{width:72px;height:40px}.dive-dial-toggle::before{right:58px}.dive-dial .dive-dial-face button{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.dive-dial-toggle,.dive-dial.is-open .dive-dial-toggle,.dial-veil,.dial-engraving,.dial-arc,.dial-vines,.dive-dial.is-open .dial-veil,.dive-dial.is-open .dial-engraving,.dive-dial.is-open .dial-arc,.dive-dial.is-open .dial-vines,.dive-dial.is-open .dive-dial-face button,.dive-dial.is-open .dive-dial-face button[aria-pressed=true]{transition-delay:0ms;transition-duration:120ms}.dive-dial.is-open button[aria-pressed=true] .time-glyph{animation:none}.dive-dial.is-open button[aria-pressed=true] .dial-time-motes i{animation:none}}
+
+/* A single moving cape reveals the face, lettering and engravings together. */
+.dive-dial{aspect-ratio:1/2}
+.dial-cloak{position:absolute;inset:0;opacity:0;clip-path:inset(50% 100% 50% 0);transform-origin:0 50%;will-change:clip-path,transform;pointer-events:none}
+.dive-dial.is-open .dial-cloak{pointer-events:auto}
+.dial-cloak .dive-dial-face{position:absolute;inset:0;height:100%}
+.dive-dial .dial-veil,.dive-dial.is-open .dial-veil{opacity:1;clip-path:none;transition:none;background:radial-gradient(ellipse at 0 50%,#b9985724,transparent 80%),linear-gradient(120deg,#d0b47b08,transparent 55%),#08192333}
+.dive-dial .dial-engraving,.dive-dial.is-open .dial-engraving{opacity:.85;clip-path:none;transition:none}
+.dive-dial .dial-arc,.dive-dial.is-open .dial-arc{stroke-dashoffset:0;transition:none}
+.dive-dial .dial-vines,.dive-dial.is-open .dial-vines{opacity:.85;clip-path:none;transition:none}
+.dive-dial .dive-dial-face button,.dive-dial.is-open .dive-dial-face button{opacity:calc(.84 * var(--tick-visibility,1));transition:color 250ms,transform 250ms}
+.dive-dial .dive-dial-face button[aria-pressed=true],.dive-dial.is-open .dive-dial-face button[aria-pressed=true]{opacity:var(--tick-visibility,1);transition:color 250ms,transform 250ms}
+.dive-dial.is-open button[aria-pressed=true] .time-glyph,.dive-dial.is-open button[aria-pressed=true] .dial-time-motes i{animation:none}
+.dive-dial .dive-dial-toggle,.dive-dial.is-open .dive-dial-toggle{transition:none}
+.dive-dial-toggle::before{transition:opacity 200ms}
+.dial-rift{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;fill:none;stroke:#dec28a;stroke-width:.7;opacity:0;filter:drop-shadow(0 0 3px #d8b87966)}
+.dive-dial .dive-dial-toggle svg{filter:drop-shadow(0 1px 1px #080e16aa) drop-shadow(0 0 calc(var(--cloak-tension,0) * 6px) #dbb96977)}
+@media(prefers-reduced-motion:reduce){.dial-cloak{transform:none!important}.dial-rift{display:none}}
