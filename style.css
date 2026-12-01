@@ -200,11 +200,14 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .dive-dial .dial-outer .dial-vines{clip-path:none;transition:none;opacity:.85}
 
 /* A continuous, thin rail holds a diffuse light band rather than a solid thumb. */
-.dive-slider{--rail-line:#c5aa7077;height:10px;border:0;border-radius:0;background:linear-gradient(90deg,transparent,var(--rail-line) 22%,var(--rail-line) 78%,transparent) center top/100% 1px no-repeat,linear-gradient(90deg,transparent,var(--rail-line) 22%,var(--rail-line) 78%,transparent) center bottom/100% 1px no-repeat,linear-gradient(90deg,transparent,#10313f12 22%,#10313f12 78%,transparent);box-shadow:none;backdrop-filter:none;overflow:visible}
-.dive-slider::before{content:'';position:absolute;inset:-17px 0;cursor:ew-resize}
-.dive-slider-handle{top:0;bottom:0;left:10%;width:20%;border:0;border-radius:0;transform:translateX(-50%);transition:none;background:radial-gradient(ellipse at center,#fff0bdc9 0%,#e8cc8755 26%,#d5b56c12 60%,transparent 82%);pointer-events:none}
-.dive-slider-handle::after{content:'';position:absolute;left:50%;top:50%;width:4px;height:4px;transform:translate(-50%,-50%);border-radius:50%;background:#fff2c7;box-shadow:0 0 5px #ffe6a7,0 0 12px #edc97b99}
+.dive-slider{--rail-line:#c5aa7077;height:18px;border:0;border-radius:0;background:linear-gradient(90deg,transparent,var(--rail-line) 22%,var(--rail-line) 78%,transparent) center top/100% 1px no-repeat,linear-gradient(90deg,transparent,var(--rail-line) 22%,var(--rail-line) 78%,transparent) center bottom/100% 1px no-repeat,linear-gradient(90deg,transparent,#10313f12 22%,#10313f12 78%,transparent);box-shadow:none;backdrop-filter:none;overflow:visible}
+.dive-slider::before{content:'';position:absolute;inset:-13px 0;cursor:ew-resize}
+.dive-slider-handle{top:2px;bottom:2px;left:10%;width:12%;max-width:96px;border:0;border-radius:0;transform:translateX(-50%);transition:none;background:radial-gradient(ellipse at center,#f6dea485 0%,#e6c57e57 18%,#d5b56c29 38%,#d5b56c0e 58%,transparent 76%);filter:blur(.7px);pointer-events:none}
+.dive-slider-handle::after{content:none}
+.slider-stops{position:absolute;inset:0;pointer-events:none}
+.slider-stop{position:absolute;left:0;top:50%;width:6px;height:6px;transform:translate(-50%,-50%);border:1px solid #cdb37b;background:transparent;border-radius:50%;opacity:.65;transition:opacity 200ms}
+.slider-stop.is-current{opacity:0}
 .slider-light-field{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none}
-.slider-light-mote{position:absolute;left:0;top:calc(50% - 1px);width:2px;height:2px;background:#ffebad;border-radius:50%;box-shadow:0 0 4px #f3d594;pointer-events:none}
-.slider-attractor{position:absolute;top:50%;width:5px;height:5px;border-radius:50%;background:#fff0b5;box-shadow:0 0 6px #ffdfa0,0 0 13px #edc97b88;pointer-events:none}
+.slider-light-mote{position:absolute;left:0;top:calc(50% - 1.5px);width:3px;height:3px;background:radial-gradient(circle,#f3d99faa,transparent 76%);border-radius:50%;filter:blur(.2px);pointer-events:none}
+.slider-attractor{position:absolute;top:50%;width:24px;height:12px;background:radial-gradient(ellipse at center,#f1d99d66,#d5b56c22 42%,transparent 76%);filter:blur(.6px);pointer-events:none}
 .dive-slider:focus-visible{--rail-line:#e0c78b99;outline:none;border:0;box-shadow:none}
