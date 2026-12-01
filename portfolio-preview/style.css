@@ -107,8 +107,15 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .dive-dial{z-index:5;transform:translate(calc(-100% - 12px),-50%);transition:transform 360ms cubic-bezier(.22,.7,.3,1)}
 .dive-dial.is-open{transform:translate(0,-50%)}
 .dive-dial-face{background:#102938e6;backdrop-filter:blur(18px);box-shadow:10px 0 35px #07192344}
-.dive-dial-toggle{position:absolute;left:calc(100% + 12px);top:50%;transform:translateY(-50%);width:32px;height:60px;display:grid;place-items:center;padding:5px;background:#102938aa;border:1px solid #a2c6d15e;border-left:0;border-radius:0 18px 18px 0;backdrop-filter:blur(8px);color:#eff7f4}
-.dive-dial-toggle svg{width:20px;height:24px;transition:transform 250ms}
+.dive-dial-toggle{position:absolute;left:calc(100% + 12px);top:50%;transform:translateY(-50%);width:76px;height:64px;display:grid;place-items:center;padding:0;background:none;border:0;border-radius:0;color:#c5a45f;outline:none}
+.dive-dial-toggle svg{width:72px;height:40px;overflow:visible;transition:transform 300ms,filter 250ms;filter:drop-shadow(0 1px 1px #080e16aa)}
+.watch-hand-body{fill:url(#dial-antique-gold);stroke:#816537;stroke-width:.5;stroke-linejoin:round}
+.watch-hand-pivot{fill:#9e7d43;stroke:#e2c381;stroke-width:.8}
+.watch-hand-pin{fill:#172b35;stroke:#e0bf79;stroke-width:.5}
+.watch-hand-engraving{fill:none;stroke:#e1c285;stroke-width:.65;stroke-linecap:round;opacity:.8}
+.dive-dial-toggle:hover svg,.dive-dial-toggle:focus-visible svg{filter:drop-shadow(0 1px 1px #080e16aa) drop-shadow(0 0 5px #dbb96966)}
+.dive-dial-toggle:focus-visible{outline:none}
 .dive-dial.is-open .dive-dial-toggle svg{transform:rotate(180deg)}
 @media(max-width:650px){.dive-view{padding-left:max(36px,4vw)}}
 @media(prefers-reduced-motion:reduce){.dive-dial,.dive-dial-toggle svg{transition-duration:120ms}}
+@media(max-width:650px){.dive-dial-toggle{width:60px}.dive-dial-toggle svg{width:58px;height:34px}}
