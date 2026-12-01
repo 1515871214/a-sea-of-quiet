@@ -91,11 +91,13 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 /* One continuous scene: the live sea and depth overlap before the camera descends. */
 .sea-depth{position:absolute;inset:0 0 auto;height:200%;transform:translateY(0);transition:transform 1500ms cubic-bezier(.44,.04,.25,1);will-change:transform;pointer-events:none}
 .sea-depth #world{height:50%;z-index:1;transform:none;transition:none;pointer-events:auto;mask-image:linear-gradient(to bottom,#000 0%,#000 80%,#000c 86%,#0004 95%,transparent 100%)}
-#voyage.is-dived .sea-depth{transform:translateY(-50%)}
+#voyage.is-dived .sea-depth{transform:translateY(-32.5%)}
 #voyage.is-dived #world{transform:none}
 .sea-depth .dive-underwater{top:40%;height:60%;z-index:0}
 .sea-depth .dive-underwater::after{display:none}
 .dive-view{transform:none;transition:opacity 350ms ease,visibility 1500ms}
 .is-dived .dive-view{transition:opacity 500ms ease 700ms,visibility 0s}
 .dive-view .dive-story,.dive-view .dive-display{position:relative}
+.dive-view{padding-top:35svh}
+@media(max-width:650px){.dive-view{padding-top:34svh}}
 @media(prefers-reduced-motion:reduce){.sea-depth{transition-duration:120ms}.is-dived .dive-view{transition-delay:0ms;transition-duration:120ms}}
