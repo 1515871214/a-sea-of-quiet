@@ -233,4 +233,19 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 @keyframes celestial-breathe{0%,100%{opacity:.2;transform:scale(.97)}48%{opacity:1;transform:scale(1.06)}}
 @keyframes celestial-unfold{0%{opacity:0;transform:scale(.18)}24%{opacity:.75}100%{opacity:1;transform:scale(1)}}
 @keyframes celestial-shimmer{0%,100%{opacity:.26}19%{opacity:.78}43%{opacity:.4}58%{opacity:.63}82%{opacity:.18}}
+/* Surface navigation shares the submerged rail, with open water above both lines. */
+.navigation .style-control{width:clamp(240px,33.333vw,740px);max-width:calc(100vw - 80px)}
+.navigation .style-control .style-tabs{position:relative;display:grid;grid-template-columns:repeat(5,1fr);height:18px;padding:0;border:0;border-radius:0;--rail-line:#d1b57799;background:linear-gradient(90deg,transparent,var(--rail-line) 22%,var(--rail-line) 78%,transparent) center top/100% 1px no-repeat,linear-gradient(90deg,transparent,var(--rail-line) 22%,var(--rail-line) 78%,transparent) center bottom/100% 1px no-repeat,linear-gradient(90deg,transparent,#10313f12 22%,#10313f12 78%,transparent);box-shadow:none;backdrop-filter:none;overflow:visible}
+.navigation .style-control .style-tabs button{position:relative;width:100%;height:44px;margin-top:-13px;border:0;border-radius:0;padding:0;display:grid;place-items:center;opacity:1;background:none;box-shadow:none;color:#e7d19c;z-index:1}
+.navigation .style-control .style-tabs button:hover,.navigation .style-control .style-tabs button.selected{background:none;box-shadow:none}
+.navigation .style-control .style-tabs button:focus-visible{outline:1px solid #e7d19c88;outline-offset:0;border-radius:4px}
+.navigation .style-control .style-tabs .surface-mark{width:6px;height:6px;margin:0;border:1px solid #d8c394aa;border-radius:50%;opacity:.65;transition:opacity 180ms,box-shadow 240ms}
+.navigation .style-control .style-tabs button:hover .surface-mark{opacity:1;box-shadow:0 0 6px #e7d19c55}
+.navigation .style-control .style-tabs button.selected .surface-mark{opacity:0}
+.style-tabs .surface-water-field{margin:0;position:absolute;inset:0;pointer-events:none;overflow:visible;z-index:2}
+.surface-bubble{position:absolute;top:50%;border:.8px solid #e6f0d7cc;border-radius:50%;background:radial-gradient(circle at 32% 25%,#fff8d555,transparent 50%);box-shadow:0 0 3px #d9e8ca25;pointer-events:none}
+.style-tabs .surface-current{position:absolute;left:0;top:calc(50% - 70px);width:100%;height:140px;overflow:visible;pointer-events:none}
+.surface-current path{fill:none;stroke:#c2e4dd;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 2px #b3d5ca55)}
+.navigation .style-control .style-tabs[data-water-paused=true] button.selected .surface-mark{opacity:1;border-color:#fff0bc;box-shadow:0 0 8px #f1d79588}
+@media(max-width:700px){.navigation .style-control{width:72vw;max-width:calc(100vw - 70px)}.navigation .style-intro{margin-bottom:24px}.navigation .swipe-hint{margin-top:20px}}
 @media(prefers-reduced-motion:reduce){.light-halo{animation:none!important;opacity:.7}.work-light:is(:hover,:focus-visible) .light-halo{opacity:.9}.work-light .light-ripple,.work-light .light-ripple::after{animation:none!important}.work-light:is(:hover,:focus-visible) .light-ripple{opacity:1;transform:scale(1)}}
