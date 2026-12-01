@@ -176,3 +176,21 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .dial-rift{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;fill:none;stroke:#dec28a;stroke-width:.7;opacity:0;filter:drop-shadow(0 0 3px #d8b87966)}
 .dive-dial .dive-dial-toggle svg{filter:drop-shadow(0 1px 1px #080e16aa) drop-shadow(0 0 calc(var(--cloak-tension,0) * 6px) #dbb96977)}
 @media(prefers-reduced-motion:reduce){.dial-cloak{transform:none!important}.dial-rift{display:none}}
+
+/* Arrival continues the cape reveal: gathered time, outward lettering, border, ring. */
+.dial-time-motes i{width:1.6px;height:1.6px;box-shadow:0 0 6px #edcc83aa}
+.dive-dial .dive-dial-face button,.dive-dial.is-open .dive-dial-face button,.dive-dial .dive-dial-face button[aria-pressed=true],.dive-dial.is-open .dive-dial-face button[aria-pressed=true]{opacity:0;transition:opacity 180ms,color 250ms,transform 250ms}
+.dive-dial.is-open:not(.is-arrived) .dive-dial-face button{pointer-events:none}
+.dive-dial.is-arrived .dive-dial-face button{opacity:calc(.84 * var(--tick-visibility,1));transition:opacity 550ms ease calc(600ms + var(--reveal-order)*160ms),color 250ms,transform 250ms}
+.dive-dial.is-arrived .dive-dial-face button[aria-pressed=true]{opacity:var(--tick-visibility,1);transition:opacity 100ms,color 250ms,transform 250ms}
+.dive-dial.is-arrived button[aria-pressed=true] .time-glyph{animation:dial-ink-condense 700ms calc(70ms + var(--glyph)*35ms) both}
+.dive-dial.is-arrived button[aria-pressed=true] .dial-time-motes i{animation:dial-light-gather 650ms calc(var(--spark)*40ms) both}
+.dial-border{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 250ms ease}
+.dive-dial.is-arrived .dial-border{stroke-dashoffset:0;transition:stroke-dashoffset 800ms cubic-bezier(.3,.05,.25,1) 650ms}
+.dial-minute-marks{clip-path:inset(50% 0 50% 0);transition:clip-path 200ms}
+.dive-dial.is-arrived .dial-minute-marks{clip-path:inset(0);transition:clip-path 850ms cubic-bezier(.3,.05,.25,1) 650ms}
+.dive-dial .dial-arc,.dive-dial.is-open .dial-arc{stroke-dashoffset:1;transition:stroke-dashoffset 250ms ease}
+.dive-dial.is-arrived .dial-arc{stroke-dashoffset:0;transition:stroke-dashoffset 1000ms cubic-bezier(.3,.05,.25,1) 950ms}
+.dive-dial .dial-vines,.dive-dial.is-open .dial-vines{clip-path:inset(50% 0 50% 0);transition:clip-path 250ms ease}
+.dive-dial.is-arrived .dial-vines{clip-path:inset(0);transition:clip-path 1000ms cubic-bezier(.3,.05,.25,1) 950ms}
+@media(prefers-reduced-motion:reduce){.dive-dial.is-arrived .dive-dial-face button,.dive-dial.is-arrived .dive-dial-face button[aria-pressed=true],.dive-dial.is-arrived .dial-border,.dive-dial.is-arrived .dial-minute-marks,.dive-dial.is-arrived .dial-arc,.dive-dial.is-arrived .dial-vines{transition-delay:0ms;transition-duration:120ms}.dive-dial.is-arrived button[aria-pressed=true] .time-glyph,.dive-dial.is-arrived button[aria-pressed=true] .dial-time-motes i{animation:none}}
