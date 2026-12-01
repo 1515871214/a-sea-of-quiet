@@ -194,3 +194,7 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .dive-dial .dial-vines,.dive-dial.is-open .dial-vines{clip-path:inset(50% 0 50% 0);transition:clip-path 250ms ease}
 .dive-dial.is-arrived .dial-vines{clip-path:inset(0);transition:clip-path 1000ms cubic-bezier(.3,.05,.25,1) 950ms}
 @media(prefers-reduced-motion:reduce){.dive-dial.is-arrived .dive-dial-face button,.dive-dial.is-arrived .dive-dial-face button[aria-pressed=true],.dive-dial.is-arrived .dial-border,.dive-dial.is-arrived .dial-minute-marks,.dive-dial.is-arrived .dial-arc,.dive-dial.is-arrived .dial-vines{transition-delay:0ms;transition-duration:120ms}.dive-dial.is-arrived button[aria-pressed=true] .time-glyph,.dive-dial.is-arrived button[aria-pressed=true] .dial-time-motes i{animation:none}}
+
+/* Irregular arc fragments rotate with the time marks, beneath the fixed reveal mask. */
+.dial-ring-segment{stroke:#dfc18a;stroke-width:1.1;stroke-linecap:round;fill:none}
+.dive-dial .dial-outer .dial-vines{clip-path:none;transition:none;opacity:.85}
