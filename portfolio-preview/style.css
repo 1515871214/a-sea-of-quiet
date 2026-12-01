@@ -101,3 +101,14 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .dive-view{padding-top:35svh}
 @media(max-width:650px){.dive-view{padding-top:34svh}}
 @media(prefers-reduced-motion:reduce){.sea-depth{transition-duration:120ms}.is-dived .dive-view{transition-delay:0ms;transition-duration:120ms}}
+
+/* The dial floats over the story; only its arrow remains when tucked away. */
+.dive-view{padding-left:max(36px,6vw)}
+.dive-dial{z-index:5;transform:translate(calc(-100% - 12px),-50%);transition:transform 360ms cubic-bezier(.22,.7,.3,1)}
+.dive-dial.is-open{transform:translate(0,-50%)}
+.dive-dial-face{background:#102938e6;backdrop-filter:blur(18px);box-shadow:10px 0 35px #07192344}
+.dive-dial-toggle{position:absolute;left:calc(100% + 12px);top:50%;transform:translateY(-50%);width:32px;height:60px;display:grid;place-items:center;padding:5px;background:#102938aa;border:1px solid #a2c6d15e;border-left:0;border-radius:0 18px 18px 0;backdrop-filter:blur(8px);color:#eff7f4}
+.dive-dial-toggle svg{width:20px;height:24px;transition:transform 250ms}
+.dive-dial.is-open .dive-dial-toggle svg{transform:rotate(180deg)}
+@media(max-width:650px){.dive-view{padding-left:max(36px,4vw)}}
+@media(prefers-reduced-motion:reduce){.dive-dial,.dive-dial-toggle svg{transition-duration:120ms}}
