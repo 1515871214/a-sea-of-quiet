@@ -62,11 +62,26 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .dive-story,.dive-display{min-height:0;min-width:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-color:#97b6c4 transparent;margin:0}
 .dive-story{padding:0 9px 16px 0}
 .dive-kicker{color:#b3ccd1;font:12px system-ui}
-.dive-story h1{font-weight:500;font-size:clamp(23px,4vw,57px);margin:12px 0;line-height:1.2}
+.dive-story h1{font-weight:500;font-size:clamp(23px,2.7vw,42px);margin:12px 0;line-height:1.35}
 .dive-story h2{font-size:16px;font-weight:500;margin-top:24px}
 .dive-story p{line-height:1.8;margin-bottom:13px}
 .dive-cover{width:100%;min-height:min(36svh,280px);display:grid;place-items:center;background:linear-gradient(135deg,#51829047,#9dbac02b);border:1px solid #b1d1d648;color:#c0d6dc;font-size:13px;border-radius:5px;overflow:hidden}
 .dive-cover img{width:100%;height:auto;display:block}
+.portfolio-media{margin:0 0 28px;min-width:0}
+.portfolio-media figcaption{font-size:12px;line-height:1.7;color:#d2e0dcaa;margin-top:9px;overflow-wrap:anywhere}
+.portfolio-image{display:block;width:100%;padding:0;border:0;border-radius:4px;overflow:hidden;cursor:zoom-in;background:#071c2633}
+.portfolio-image img{display:block;width:100%;height:auto}
+.portfolio-media video{display:block;width:100%;max-height:calc(60svh - 54px);object-fit:contain;background:#071b2380;border-radius:4px}
+.portfolio-document{display:flex;flex-direction:column;gap:12px;padding:24px;border:1px solid #d8c19344;border-radius:4px;background:#102a3433;text-decoration:none;color:#e9dfc5;overflow-wrap:anywhere}
+.portfolio-document:hover{background:#29445266;border-color:#d8c19388}
+.portfolio-document strong{font-size:16px;font-weight:400;line-height:1.7}
+.portfolio-document-type{font:11px system-ui;letter-spacing:2px;opacity:.65}
+.portfolio-document>span:last-child{font-size:13px;opacity:.7}
+.portfolio-lightbox{width:min(1200px,94vw);max-width:94vw;max-height:92svh;padding:48px 20px 20px;border:1px solid #d4bd8044;border-radius:6px;background:#102632;color:#e6e6d7;overflow:auto;pointer-events:auto}
+.portfolio-lightbox::backdrop{background:#03111ee0;backdrop-filter:blur(8px)}
+.portfolio-lightbox img{display:block;max-width:100%;height:auto;margin:auto}
+.portfolio-lightbox p{font-size:13px;line-height:1.7;margin:18px 0 0}
+.portfolio-lightbox-close{position:sticky;display:block;top:0;margin:-40px 0 12px auto;width:36px;height:32px;font:28px Georgia;color:#e8d4a1;background:#102632cc;border-radius:4px}
 .dive-dial{position:absolute;left:0;top:50%;transform:translateY(-50%);width:var(--dial-radius)}
 .dive-dial::before{content:"";position:absolute;inset:-10px -12px -10px 0;border:1px solid #a2c6d15e;border-left:0;border-radius:0 100% 100% 0 / 0 50% 50% 0;pointer-events:none}
 .dive-dial-face{width:100%;aspect-ratio:1/2;position:relative;border:1px solid #91b6c385;border-left:0;border-radius:0 100% 100% 0 / 0 50% 50% 0;background:#152e3a7d;touch-action:none;cursor:grab}
