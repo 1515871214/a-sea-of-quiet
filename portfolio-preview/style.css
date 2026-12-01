@@ -220,12 +220,12 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 
 /* Celestial entrance: one outward reveal, followed by stationary breathing light. */
 .horizon-note{opacity:.62}
-.work-light{--halo-rgb:184,111,41;--halo-glow:255,222,151;width:var(--light-size,64px);height:var(--light-size,64px);margin:calc(var(--light-size,64px) / -2) 0 0 calc(var(--light-size,64px) / -2);padding:0;isolation:isolate}
+.work-light{--halo-rgb:245,204,103;--halo-glow:255,229,158;width:var(--light-size,64px);height:var(--light-size,64px);margin:calc(var(--light-size,64px) / -2) 0 0 calc(var(--light-size,64px) / -2);padding:0;isolation:isolate}
 .work-light[data-light=moon]{--halo-rgb:231,234,214;--halo-glow:230,237,221}
 .work-light:hover,.work-light:focus-visible{box-shadow:none;outline:none}
 .light-halo,.light-ripple{position:absolute;left:50%;top:50%;border-radius:50%;pointer-events:none;background:none}
 .light-halo{width:var(--light-ring,54px);height:var(--light-ring,54px);margin:calc(var(--light-ring,54px) / -2);border:1.8px solid rgba(var(--halo-rgb),.9);box-shadow:0 0 13px rgba(var(--halo-glow),.65),inset 0 0 7px rgba(var(--halo-glow),.3);animation:celestial-breathe 2.4s ease-in-out infinite}
-.light-ripple{width:calc(var(--halo-extent,152px)*var(--ring-ratio));height:calc(var(--halo-extent,152px)*var(--ring-ratio));margin:calc(var(--halo-extent,152px)*var(--ring-ratio) / -2);opacity:0;transform:scale(.18)}
+.light-ripple{width:calc(var(--halo-extent,304px)*var(--ring-ratio));height:calc(var(--halo-extent,304px)*var(--ring-ratio));margin:calc(var(--halo-extent,304px)*var(--ring-ratio) / -2);opacity:0;transform:scale(.18)}
 .light-ripple::after{content:"";position:absolute;inset:0;border:var(--ring-width) solid rgba(var(--halo-rgb),.85);border-radius:50%;box-shadow:0 0 10px rgba(var(--halo-glow),.4),inset 0 0 5px rgba(var(--halo-glow),.18);opacity:.6}
 .work-light:is(:hover,:focus-visible) .light-halo{animation:none;opacity:.9;transform:scale(1)}
 .work-light:is(:hover,:focus-visible) .light-ripple{animation:celestial-unfold 1.25s cubic-bezier(.16,.6,.25,1) var(--ring-delay) both}
