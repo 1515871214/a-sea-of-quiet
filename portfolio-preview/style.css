@@ -218,16 +218,19 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .slider-attractor{position:absolute;top:50%;width:24px;height:12px;background:radial-gradient(ellipse at center,#f1d99d66,#d5b56c22 42%,transparent 76%);filter:blur(.6px);pointer-events:none}
 .dive-slider:focus-visible{--rail-line:#e0c78b99;outline:none;border:0;box-shadow:none}
 
-/* A quietly breathing celestial entrance, with outward ripples on hover or focus. */
+/* Celestial entrance: one outward reveal, followed by stationary breathing light. */
 .horizon-note{opacity:.62}
-.work-light{--halo-rgb:242,211,145;width:var(--light-size,64px);height:var(--light-size,64px);margin:calc(var(--light-size,64px) / -2) 0 0 calc(var(--light-size,64px) / -2);padding:0;isolation:isolate}
-.work-light[data-light=moon]{--halo-rgb:224,229,212}
+.work-light{--halo-rgb:184,111,41;--halo-glow:255,222,151;width:var(--light-size,64px);height:var(--light-size,64px);margin:calc(var(--light-size,64px) / -2) 0 0 calc(var(--light-size,64px) / -2);padding:0;isolation:isolate}
+.work-light[data-light=moon]{--halo-rgb:231,234,214;--halo-glow:230,237,221}
 .work-light:hover,.work-light:focus-visible{box-shadow:none;outline:none}
-.light-halo,.light-ripple{position:absolute;left:50%;top:50%;width:var(--light-ring,54px);height:var(--light-ring,54px);margin:calc(var(--light-ring,54px) / -2) 0 0 calc(var(--light-ring,54px) / -2);border:1px solid rgba(var(--halo-rgb),.65);border-radius:50%;pointer-events:none;background:none}
-.light-halo{opacity:.3;box-shadow:0 0 9px rgba(var(--halo-rgb),.22),inset 0 0 6px rgba(var(--halo-rgb),.08);animation:celestial-breathe 4.8s ease-in-out infinite;transition:box-shadow 350ms}
-.light-ripple{opacity:0;border-color:rgba(var(--halo-rgb),.6);box-shadow:0 0 7px rgba(var(--halo-rgb),.13)}
-.work-light:is(:hover,:focus-visible) .light-halo{animation:none;opacity:1;box-shadow:0 0 15px rgba(var(--halo-rgb),.35),inset 0 0 9px rgba(var(--halo-rgb),.1)}
-.work-light:is(:hover,:focus-visible) .light-ripple{animation:celestial-ripple 2.8s cubic-bezier(.15,.45,.35,1) calc(var(--ripple)*.7s) infinite both}
-@keyframes celestial-breathe{0%,100%{opacity:.18;transform:scale(.98)}50%{opacity:.65;transform:scale(1.04)}}
-@keyframes celestial-ripple{0%{opacity:0;transform:scale(1)}12%{opacity:.52}100%{opacity:0;transform:scale(2.25)}}
-@media(prefers-reduced-motion:reduce){.light-halo{animation:none!important;opacity:.55}.work-light:is(:hover,:focus-visible) .light-halo{opacity:1}.work-light .light-ripple{animation:none!important;opacity:0}.light-halo{transition:none}}
+.light-halo,.light-ripple{position:absolute;left:50%;top:50%;border-radius:50%;pointer-events:none;background:none}
+.light-halo{width:var(--light-ring,54px);height:var(--light-ring,54px);margin:calc(var(--light-ring,54px) / -2);border:1.8px solid rgba(var(--halo-rgb),.9);box-shadow:0 0 13px rgba(var(--halo-glow),.65),inset 0 0 7px rgba(var(--halo-glow),.3);animation:celestial-breathe 2.4s ease-in-out infinite}
+.light-ripple{width:calc(var(--halo-extent,152px)*var(--ring-ratio));height:calc(var(--halo-extent,152px)*var(--ring-ratio));margin:calc(var(--halo-extent,152px)*var(--ring-ratio) / -2);opacity:0;transform:scale(.18)}
+.light-ripple::after{content:"";position:absolute;inset:0;border:var(--ring-width) solid rgba(var(--halo-rgb),.85);border-radius:50%;box-shadow:0 0 10px rgba(var(--halo-glow),.4),inset 0 0 5px rgba(var(--halo-glow),.18);opacity:.6}
+.work-light:is(:hover,:focus-visible) .light-halo{animation:none;opacity:.9;transform:scale(1)}
+.work-light:is(:hover,:focus-visible) .light-ripple{animation:celestial-unfold 1.25s cubic-bezier(.16,.6,.25,1) var(--ring-delay) both}
+.work-light:is(:hover,:focus-visible) .light-ripple::after{animation:celestial-shimmer var(--ring-time) ease-in-out var(--ring-phase) infinite}
+@keyframes celestial-breathe{0%,100%{opacity:.2;transform:scale(.97)}48%{opacity:1;transform:scale(1.06)}}
+@keyframes celestial-unfold{0%{opacity:0;transform:scale(.18)}24%{opacity:.75}100%{opacity:1;transform:scale(1)}}
+@keyframes celestial-shimmer{0%,100%{opacity:.26}19%{opacity:.78}43%{opacity:.4}58%{opacity:.63}82%{opacity:.18}}
+@media(prefers-reduced-motion:reduce){.light-halo{animation:none!important;opacity:.7}.work-light:is(:hover,:focus-visible) .light-halo{opacity:.9}.work-light .light-ripple,.work-light .light-ripple::after{animation:none!important}.work-light:is(:hover,:focus-visible) .light-ripple{opacity:1;transform:scale(1)}}
