@@ -217,6 +217,17 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 
 /* Irregular arc fragments rotate with the time marks, beneath the fixed reveal mask. */
 .dial-ring-segment{stroke:#dfc18a;stroke-width:1.1;stroke-linecap:round;fill:none}
+.dial-mechanism{fill:none;stroke:#d8b975;stroke-width:1.05;opacity:.78}
+.dial-gear polygon{fill:#c6a5600a;stroke-width:1.2;stroke-linejoin:round}
+.dial-filigree{stroke-width:1;opacity:.85}
+.dial-inner-rim{stroke-width:.8;opacity:.65}
+.dive-dial .dial-veil,.dive-dial.is-open .dial-veil{background:#08192314}
+.dial-rift{display:none}
+.dive-dial.is-arrived .dial-border{stroke-dashoffset:0;stroke-width:1.15;transition:none}
+.dive-dial.is-arrived .dive-dial-face button{transition:opacity 550ms ease calc(330ms + var(--reveal-order)*100ms),color 250ms,transform 250ms}
+.dive-dial.is-arrived .dial-minute-marks{transition:clip-path 750ms cubic-bezier(.3,.05,.25,1) 430ms}
+.dive-dial.is-arrived .dial-arc{transition:stroke-dashoffset 750ms cubic-bezier(.3,.05,.25,1) 430ms}
+@media(prefers-reduced-motion:reduce){.dive-dial.is-arrived .dial-arc,.dive-dial.is-arrived .dial-minute-marks,.dive-dial.is-arrived .dive-dial-face button{transition-delay:0ms;transition-duration:120ms}}
 .dive-dial .dial-outer .dial-vines{clip-path:none;transition:none;opacity:.85}
 
 /* A continuous, thin rail holds a diffuse light band rather than a solid thumb. */
