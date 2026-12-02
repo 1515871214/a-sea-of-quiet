@@ -115,12 +115,12 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 #voyage.is-dived #world{transform:none}
 .sea-depth .dive-underwater{top:40%;height:60%;z-index:0}
 .sea-depth .dive-underwater::after{display:none}
-.dive-view{transform:none;transition:opacity 350ms ease,visibility 1500ms}
-.is-dived .dive-view{transition:opacity 500ms ease 700ms,visibility 0s}
+.dive-view{transform:none;transition:opacity 1100ms cubic-bezier(.4,0,.6,1),visibility 0s linear 1100ms}
+.is-dived .dive-view{transition:opacity 1600ms cubic-bezier(.25,.1,.25,1) 650ms,visibility 0s}
 .dive-view .dive-story,.dive-view .dive-display{position:relative}
 .dive-view{padding-top:8.333svh}
 @media(max-width:650px){.dive-view{padding-top:8svh}}
-@media(prefers-reduced-motion:reduce){.sea-depth{transition-duration:120ms}.is-dived .dive-view{transition-delay:0ms;transition-duration:120ms}}
+@media(prefers-reduced-motion:reduce){.sea-depth{transition-duration:120ms}.dive-view,.is-dived .dive-view{transition-delay:0ms;transition-duration:120ms}}
 
 /* The dial floats over the story; only its arrow remains when tucked away. */
 .dive-view{padding-left:max(36px,6vw)}
