@@ -115,8 +115,8 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 #voyage.is-dived #world{transform:none}
 .sea-depth .dive-underwater{top:40%;height:60%;z-index:0}
 .sea-depth .dive-underwater::after{display:none}
-.dive-view{transform:none;transition:opacity 1100ms cubic-bezier(.4,0,.6,1),visibility 0s linear 1100ms}
-.is-dived .dive-view{transition:opacity 1600ms cubic-bezier(.25,.1,.25,1) 650ms,visibility 0s}
+.dive-view{transform:translateY(65svh);transition:transform 1500ms cubic-bezier(.44,.04,.25,1),opacity 1100ms cubic-bezier(.4,0,.6,1),visibility 0s linear 1100ms}
+.is-dived .dive-view{transform:translateY(0);transition:transform 0s,opacity 1600ms cubic-bezier(.25,.1,.25,1) 650ms,visibility 0s}
 .dive-view .dive-story,.dive-view .dive-display{position:relative}
 .dive-view{padding-top:8.333svh}
 @media(max-width:650px){.dive-view{padding-top:8svh}}
