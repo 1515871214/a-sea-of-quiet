@@ -71,7 +71,7 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .portfolio-media figcaption{font-size:12px;line-height:1.7;color:#d2e0dcaa;margin-top:9px;overflow-wrap:anywhere}
 .portfolio-image{display:block;width:100%;padding:0;border:0;border-radius:4px;overflow:hidden;cursor:zoom-in;background:#071c2633}
 .portfolio-image img{display:block;width:100%;height:auto}
-.portfolio-media video{display:block;width:100%;max-height:calc(70svh - 54px);object-fit:contain;background:#071b2380;border-radius:4px}
+.portfolio-media video{display:block;width:100%;max-height:calc(86svh - 54px);object-fit:contain;background:#071b2380;border-radius:4px}
 .portfolio-document{display:flex;flex-direction:column;gap:12px;padding:24px;border:1px solid #d8c19344;border-radius:4px;background:#102a3433;text-decoration:none;color:#e9dfc5;overflow-wrap:anywhere}
 .portfolio-document:hover{background:#29445266;border-color:#d8c19388}
 .portfolio-document strong{font-size:16px;font-weight:400;line-height:1.7}
@@ -118,8 +118,8 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .dive-view{transform:none;transition:opacity 350ms ease,visibility 1500ms}
 .is-dived .dive-view{transition:opacity 500ms ease 700ms,visibility 0s}
 .dive-view .dive-story,.dive-view .dive-display{position:relative}
-.dive-view{padding-top:25svh}
-@media(max-width:650px){.dive-view{padding-top:24svh}}
+.dive-view{padding-top:8.333svh}
+@media(max-width:650px){.dive-view{padding-top:8svh}}
 @media(prefers-reduced-motion:reduce){.sea-depth{transition-duration:120ms}.is-dived .dive-view{transition-delay:0ms;transition-duration:120ms}}
 
 /* The dial floats over the story; only its arrow remains when tucked away. */
