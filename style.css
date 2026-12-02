@@ -275,3 +275,6 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .navigation .style-control .style-tabs[data-water-paused=true] button.selected .surface-mark{opacity:1;border-color:#fff0bc;box-shadow:0 0 8px #f1d79588}
 @media(max-width:700px){.navigation .style-control{width:72vw;max-width:calc(100vw - 70px)}.navigation .style-intro{margin-bottom:24px}.navigation .swipe-hint{margin-top:20px}}
 @media(prefers-reduced-motion:reduce){.light-halo{animation:none!important;opacity:.7}.work-light:is(:hover,:focus-visible) .light-halo{opacity:.9}.work-light .light-ripple,.work-light .light-ripple::after{animation:none!important}.work-light:is(:hover,:focus-visible) .light-ripple{opacity:1;transform:scale(1)}}
+
+body.quill-sea .masthead,body.quill-sea .horizon-note{color:#e1d9bd}
+body.quill-sea .weather-main{color:#284a50}
