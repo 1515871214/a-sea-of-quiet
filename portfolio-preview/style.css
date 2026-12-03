@@ -265,7 +265,7 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 .navigation .style-control .style-tabs button{position:relative;width:100%;height:44px;margin-top:-13px;border:0;border-radius:0;padding:0;display:grid;place-items:center;opacity:1;background:none;box-shadow:none;color:#e7d19c;z-index:1}
 .navigation .style-control .style-tabs button:hover,.navigation .style-control .style-tabs button.selected{background:none;box-shadow:none}
 .navigation .style-control .style-tabs button:focus-visible{outline:1px solid #e7d19c88;outline-offset:0;border-radius:4px}
-.navigation .style-control .style-tabs .surface-mark{width:16px;height:16px;margin:0;border:1px solid #d8c394aa;border-radius:50%;opacity:.65;transition:opacity 180ms,box-shadow 240ms}
+.navigation .style-control .style-tabs .surface-mark{width:12px;height:12px;margin:0;border:1px solid #d8c394aa;border-radius:50%;opacity:.65;transition:opacity 180ms,box-shadow 240ms}
 .navigation .style-control .style-tabs button:hover .surface-mark{opacity:1;box-shadow:0 0 6px #e7d19c55}
 .navigation .style-control .style-tabs button.selected .surface-mark{opacity:0}
 .style-tabs .surface-water-field{margin:0;position:absolute;inset:0;pointer-events:none;overflow:visible;z-index:2}
