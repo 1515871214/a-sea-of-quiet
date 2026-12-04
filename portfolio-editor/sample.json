@@ -1,0 +1,285 @@
+{
+  "content": [
+    {
+      "title": "图像与排版",
+      "works": [
+        {
+          "title": "把作品排成你喜欢的样子",
+          "summary": "拖动卡片改变位置，拖动边角调整大小。按住 Shift 多选，用磁吸与对齐工具整理布局。",
+          "sections": [
+            {
+              "title": "试着编辑",
+              "text": "把已有图片拖进卡片夹，直接改名字，悬停预览真实动效。"
+            }
+          ],
+          "id": "demo-0",
+          "label": "作品 01",
+          "time": 0.25,
+          "light": "sun",
+          "layoutMode": "free",
+          "media": [
+            {
+              "kind": "image",
+              "name": "视觉练习 1",
+              "caption": "视觉练习 1",
+              "src": "assets/study-1.svg",
+              "width": 700,
+              "height": 900,
+              "frame": {
+                "x": 32,
+                "y": 40,
+                "w": 290,
+                "h": 365
+              }
+            },
+            {
+              "kind": "image",
+              "name": "视觉练习 2",
+              "caption": "视觉练习 2",
+              "src": "assets/study-2.svg",
+              "width": 700,
+              "height": 900,
+              "frame": {
+                "x": 350,
+                "y": 40,
+                "w": 290,
+                "h": 210
+              }
+            },
+            {
+              "kind": "image",
+              "name": "视觉练习 4",
+              "caption": "视觉练习 4",
+              "src": "assets/study-4.svg",
+              "width": 700,
+              "height": 900,
+              "frame": {
+                "x": 32,
+                "y": 435,
+                "w": 290,
+                "h": 220
+              }
+            },
+            {
+              "kind": "folder",
+              "name": "灵感收藏夹",
+              "caption": "灵感收藏夹",
+              "items": [
+                {
+                  "kind": "image",
+                  "name": "视觉练习 3",
+                  "caption": "视觉练习 3",
+                  "src": "assets/study-3.svg",
+                  "width": 700,
+                  "height": 900
+                },
+                {
+                  "kind": "image",
+                  "name": "视觉练习 4",
+                  "caption": "视觉练习 4",
+                  "src": "assets/study-4.svg",
+                  "width": 700,
+                  "height": 900
+                },
+                {
+                  "kind": "image",
+                  "name": "视觉练习 5",
+                  "caption": "视觉练习 5",
+                  "src": "assets/study-5.svg",
+                  "width": 700,
+                  "height": 900
+                }
+              ],
+              "appearance": {
+                "color": "#ffffff",
+                "opacity": 0.4
+              },
+              "frame": {
+                "x": 350,
+                "y": 280,
+                "w": 610,
+                "h": 375
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "动态作品",
+      "works": [
+        {
+          "title": "导入你的影像作品",
+          "summary": "拖动卡片改变位置，拖动边角调整大小。按住 Shift 多选，用磁吸与对齐工具整理布局。",
+          "sections": [
+            {
+              "title": "试着编辑",
+              "text": "把已有图片拖进卡片夹，直接改名字，悬停预览真实动效。"
+            }
+          ],
+          "id": "demo-1",
+          "label": "作品 01",
+          "time": 0.25,
+          "light": "sun",
+          "layoutMode": "free",
+          "media": [
+            {
+              "kind": "image",
+              "name": "视觉练习 2",
+              "caption": "视觉练习 2",
+              "src": "assets/study-2.svg",
+              "width": 700,
+              "height": 900,
+              "frame": {
+                "x": 60,
+                "y": 50,
+                "w": 450,
+                "h": 570
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "卡包组件",
+      "works": [
+        {
+          "title": "把灵感装进卡片夹",
+          "summary": "拖动卡片改变位置，拖动边角调整大小。按住 Shift 多选，用磁吸与对齐工具整理布局。",
+          "sections": [
+            {
+              "title": "试着编辑",
+              "text": "把已有图片拖进卡片夹，直接改名字，悬停预览真实动效。"
+            }
+          ],
+          "id": "demo-2",
+          "label": "作品 01",
+          "time": 0.25,
+          "light": "sun",
+          "layoutMode": "free",
+          "media": [
+            {
+              "kind": "folder",
+              "name": "灵感收藏夹",
+              "caption": "灵感收藏夹",
+              "items": [
+                {
+                  "kind": "image",
+                  "name": "视觉练习 3",
+                  "caption": "视觉练习 3",
+                  "src": "assets/study-3.svg",
+                  "width": 700,
+                  "height": 900
+                },
+                {
+                  "kind": "image",
+                  "name": "视觉练习 4",
+                  "caption": "视觉练习 4",
+                  "src": "assets/study-4.svg",
+                  "width": 700,
+                  "height": 900
+                },
+                {
+                  "kind": "image",
+                  "name": "视觉练习 5",
+                  "caption": "视觉练习 5",
+                  "src": "assets/study-5.svg",
+                  "width": 700,
+                  "height": 900
+                }
+              ],
+              "appearance": {
+                "color": "#ffffff",
+                "opacity": 0.4
+              },
+              "frame": {
+                "x": 350,
+                "y": 280,
+                "w": 610,
+                "h": 375
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "自由布局",
+      "works": [
+        {
+          "title": "留白与秩序",
+          "summary": "拖动卡片改变位置，拖动边角调整大小。按住 Shift 多选，用磁吸与对齐工具整理布局。",
+          "sections": [
+            {
+              "title": "试着编辑",
+              "text": "把已有图片拖进卡片夹，直接改名字，悬停预览真实动效。"
+            }
+          ],
+          "id": "demo-3",
+          "label": "作品 01",
+          "time": 0.25,
+          "light": "sun",
+          "layoutMode": "free",
+          "media": [
+            {
+              "kind": "image",
+              "name": "视觉练习 4",
+              "caption": "视觉练习 4",
+              "src": "assets/study-4.svg",
+              "width": 700,
+              "height": 900,
+              "frame": {
+                "x": 60,
+                "y": 50,
+                "w": 450,
+                "h": 570
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "我的作品",
+      "works": [
+        {
+          "title": "开始自己的作品集",
+          "summary": "拖动卡片改变位置，拖动边角调整大小。按住 Shift 多选，用磁吸与对齐工具整理布局。",
+          "sections": [
+            {
+              "title": "试着编辑",
+              "text": "把已有图片拖进卡片夹，直接改名字，悬停预览真实动效。"
+            }
+          ],
+          "id": "demo-4",
+          "label": "作品 01",
+          "time": 0.25,
+          "light": "sun",
+          "layoutMode": "free",
+          "media": [
+            {
+              "kind": "image",
+              "name": "视觉练习 5",
+              "caption": "视觉练习 5",
+              "src": "assets/study-5.svg",
+              "width": 700,
+              "height": 900,
+              "frame": {
+                "x": 60,
+                "y": 50,
+                "w": 450,
+                "h": 570
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "columns": 2,
+    "gap": 16,
+    "radius": 16
+  }
+}
