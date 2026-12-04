@@ -298,3 +298,4 @@ body.quill-sea .weather-main{color:#284a50}
 .portfolio-lightbox p{margin:0;max-width:calc(100vw - 48px);font-size:12px;line-height:1.6;text-align:center;pointer-events:none}
 .portfolio-lightbox-close{position:absolute;right:18px;top:16px;margin:0;width:40px;height:40px;border-radius:50%;background:#10263299;z-index:2;font:30px/1 system-ui;color:#f0ddb2}
 @media(max-width:700px){.portfolio-masonry{column-width:140px;column-gap:12px}.portfolio-masonry .portfolio-media{margin-bottom:14px}.portfolio-media figcaption{font-size:11px}.portfolio-image,.portfolio-video-frame,.portfolio-document{border-radius:13px}}
+.portfolio-masonry{column-count:var(--gallery-columns,2);column-gap:var(--gallery-gap,16px)}.portfolio-image,.portfolio-video-frame,.portfolio-document,.portfolio-media video{border-radius:var(--gallery-radius,16px)}
