@@ -3969,11 +3969,11 @@ paperCoord=paperPattern;`),d.fragmentShader=`varying vec2 paperCoord;
         </svg>
       </button>
       <article class="dive-story" tabindex="0"></article>
+      <button class="dive-work-arrow dive-work-previous" type="button" aria-label="\u4E0A\u4E00\u4E2A\u4F5C\u54C1" aria-controls="portfolio-work-display"><svg viewBox="0 0 64 40" aria-hidden="true"><path class="surface-chevron" d="M5 31C16 24 24 13 32 5C40 13 48 24 59 31C47 29 39 22 32 14C25 22 17 29 5 31Z"/></svg></button>
       <div class="dive-work-browser">
-        <button class="dive-work-arrow dive-work-previous" type="button" aria-label="\u4E0A\u4E00\u4E2A\u4F5C\u54C1" aria-controls="portfolio-work-display"><svg viewBox="0 0 64 40" aria-hidden="true"><path class="surface-chevron" d="M5 31C16 24 24 13 32 5C40 13 48 24 59 31C47 29 39 22 32 14C25 22 17 29 5 31Z"/></svg></button>
         <figure class="dive-display" id="portfolio-work-display" aria-label="\u4F5C\u54C1\u5C55\u793A" tabindex="0"></figure>
-        <button class="dive-work-arrow dive-work-next" type="button" aria-label="\u4E0B\u4E00\u4E2A\u4F5C\u54C1" aria-controls="portfolio-work-display"><svg viewBox="0 0 64 40" aria-hidden="true"><path class="surface-chevron" d="M5 31C16 24 24 13 32 5C40 13 48 24 59 31C47 29 39 22 32 14C25 22 17 29 5 31Z"/></svg></button>
       </div>
+      <button class="dive-work-arrow dive-work-next" type="button" aria-label="\u4E0B\u4E00\u4E2A\u4F5C\u54C1" aria-controls="portfolio-work-display"><svg viewBox="0 0 64 40" aria-hidden="true"><path class="surface-chevron" d="M5 31C16 24 24 13 32 5C40 13 48 24 59 31C47 29 39 22 32 14C25 22 17 29 5 31Z"/></svg></button>
       <nav class="dive-dial" aria-label="\u672C\u677F\u5757\u4F5C\u54C1">
         <div class="dial-cloak">
         <div class="dial-veil" aria-hidden="true"></div>
