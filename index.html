@@ -7,7 +7,7 @@
   <meta name="description" content="把时间放慢一点。五种海面，随昼夜与天气变换。">
   <title>浮游 · A Sea of Quiet</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23deece9'/%3E%3Ccircle cx='32' cy='25' r='9' fill='%23f1b16e'/%3E%3Cpath d='M10 43q11-4 22 0t22 0M10 50q11-4 22 0t22 0' fill='none' stroke='%2327454c' stroke-width='2'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=20261130-cloud-decks">
+  <link rel="stylesheet" href="style.css?v=portfolio-centered-arrows-v82">
 </head>
 <body>
   <main id="voyage" aria-label="浮游，交互式海上航行场景">
@@ -30,7 +30,7 @@
         <span class="cord-hint">拉 下 夜 色 <span>↓</span></span>
       </div>
     </header>
-    <div class="horizon-note" aria-hidden="true"><span></span> 不必抵达，亦是航行 <span></span></div>
+    <div class="horizon-note" id="dive-instruction"><span aria-hidden="true"></span> 轻点日月，查看作品 <span aria-hidden="true"></span></div>
     <button class="scene-arrow previous" aria-label="上一种海面"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button>
     <button class="scene-arrow next" aria-label="下一种海面"><svg viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button>
     <footer class="navigation">
@@ -38,11 +38,11 @@
       <div class="style-control">
         <p class="style-intro"><span id="style-description">光落在浪尖，海有了呼吸。</span></p>
         <nav class="style-tabs" aria-label="选择海面风格">
-          <button data-style="0" class="selected" aria-pressed="true"><svg viewBox="0 0 32 23"><path d="M2 15c5-9 8 7 14-2S25 4 30 9M2 20c6-5 9 3 15-2s9-2 13-1M6 8l3-3m13-1 2-3"/></svg><span>赛璐璐</span><i>CEL</i></button>
-          <button data-style="1" aria-pressed="false"><svg viewBox="0 0 32 23"><path d="M2 10q6-9 13 0t15 0v5H2zM2 17q6-6 13 0t15 0v5H2z"/></svg><span>剪纸</span><i>PAPER</i></button>
-          <button data-style="2" aria-pressed="false"><svg viewBox="0 0 32 23"><path d="M2 8q7-8 14 0t14 0M2 13q7-8 14 0t14 0M2 18q7-8 14 0t14 0M6 5l4 14m5-16 4 17M25 5l4 14"/></svg><span>岩彩</span><i>MINERAL</i></button>
-          <button data-style="3" aria-pressed="false"><svg viewBox="0 0 32 23"><path d="M1 19c3-14 20-20 20-8 0 10-16 10-12 0 3-6 10-3 7 1M19 20c2-9 12-12 12-5 0 6-8 7-7 2"/></svg><span>金线</span><i>GOLD INK</i></button>
-          <button data-style="4" aria-pressed="false"><svg viewBox="0 0 32 23"><path d="M3 6h5v5H3zM12 3h5v5h-5zM21 7h5v5h-5zM8 15h5v5H8zM18 15h5v5h-5z" stroke-width="3"/></svg><span>像素</span><i>PIXEL</i></button>
+          <button type="button" data-style="0" class="selected" aria-label="赛璐璐" aria-pressed="true"><span class="surface-mark" aria-hidden="true"></span></button>
+          <button type="button" data-style="1" aria-label="剪纸" aria-pressed="false"><span class="surface-mark" aria-hidden="true"></span></button>
+          <button type="button" data-style="2" aria-label="岩彩" aria-pressed="false"><span class="surface-mark" aria-hidden="true"></span></button>
+          <button type="button" data-style="3" aria-label="金线" aria-pressed="false"><span class="surface-mark" aria-hidden="true"></span></button>
+          <button type="button" data-style="4" aria-label="像素" aria-pressed="false"><span class="surface-mark" aria-hidden="true"></span></button>
         </nav>
         <div class="swipe-hint"><span>←</span> 左右滑动，换一片海 <span>→</span></div>
       </div>
@@ -58,6 +58,6 @@
       <div class="guide-foot">实时绘制的海 · 程序化材质 · 无尽的航行</div>
     </dialog>
   </main>
-  <script src="app.js?v=20261130-cloud-decks"></script>
+  <script src="app.js?v=portfolio-centered-arrows-v82"></script>
 </body>
 </html>
