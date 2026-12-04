@@ -163,3 +163,8 @@
 .portfolio-media>.portfolio-document-reader{flex:1;min-height:0}
 .portfolio-masonry:not(.portfolio-free) .portfolio-media>.portfolio-document-reader{height:620px;flex:auto}
 .portfolio-document-pages p{padding:20px;font:14px/1.8 system-ui}
+
+.portfolio-lightbox-media{position:relative}
+.portfolio-video-quality{position:absolute;left:10px;top:10px;z-index:2;min-width:44px;min-height:30px;padding:5px 10px;border:1px solid #eedcaf55;border-radius:20px;background:#102632b8;color:#f2ddb0;font:12px/1.4 system-ui;cursor:pointer;backdrop-filter:blur(8px)}
+.portfolio-video-quality:hover,.portfolio-video-quality:focus-visible{background:#264e5ee8}
+.portfolio-video-quality:focus-visible{outline:2px solid #e8cf93;outline-offset:2px}
