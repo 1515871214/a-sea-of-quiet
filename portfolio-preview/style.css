@@ -278,3 +278,23 @@ body:has(#voyage.is-dived) .ocean-tuner{visibility:hidden}
 
 body.quill-sea .masthead,body.quill-sea .horizon-note{color:#e1d9bd}
 body.quill-sea .weather-main{color:#284a50}
+/* Rounded masonry gallery and shared-element media viewer. */
+.dive-display{border-radius:18px;padding:0 6px 24px 0}
+.portfolio-masonry{column-count:2;column-width:210px;column-gap:16px}
+.portfolio-masonry.is-single{column-count:1}
+.portfolio-masonry .portfolio-media{break-inside:avoid;display:inline-block;width:100%;margin:0 0 18px;vertical-align:top}
+.portfolio-image,.portfolio-video-frame,.portfolio-document{border-radius:16px;overflow:hidden}
+.portfolio-image{background:transparent}
+.portfolio-video-frame{position:relative}
+.portfolio-media video{width:100%;height:auto;max-height:none;object-fit:contain;background:transparent;border-radius:16px}
+.portfolio-video-zoom{position:absolute;right:8px;top:8px;width:32px;height:32px;border-radius:50%;background:#102632b8;color:#f2ddb0;font:24px/1 system-ui;backdrop-filter:blur(8px)}
+.portfolio-lightbox{position:fixed;inset:0;width:100vw;height:100svh;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;background:transparent;overflow:hidden;color:#e6e6d7}
+.portfolio-lightbox[open]{display:grid;place-items:center}
+.portfolio-lightbox::backdrop{background:transparent;backdrop-filter:none}
+.portfolio-lightbox-shade{position:absolute;inset:0;background:#03111edb;backdrop-filter:blur(8px);pointer-events:none}
+.portfolio-lightbox-stage{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;pointer-events:none;max-width:100%}
+.portfolio-lightbox-media{transform-origin:0 0;border-radius:16px;overflow:hidden;pointer-events:auto;background:transparent;will-change:transform}
+.portfolio-lightbox-media img,.portfolio-lightbox-media video{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;margin:0;background:transparent}
+.portfolio-lightbox p{margin:0;max-width:calc(100vw - 48px);font-size:12px;line-height:1.6;text-align:center;pointer-events:none}
+.portfolio-lightbox-close{position:absolute;right:18px;top:16px;margin:0;width:40px;height:40px;border-radius:50%;background:#10263299;z-index:2;font:30px/1 system-ui;color:#f0ddb2}
+@media(max-width:700px){.portfolio-masonry{column-width:140px;column-gap:12px}.portfolio-masonry .portfolio-media{margin-bottom:14px}.portfolio-media figcaption{font-size:11px}.portfolio-image,.portfolio-video-frame,.portfolio-document{border-radius:13px}}
